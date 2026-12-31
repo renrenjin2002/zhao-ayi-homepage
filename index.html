@@ -807,6 +807,114 @@
       gap: 14px;
     }
 
+    .care-moments-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+      margin-bottom: 14px;
+    }
+
+    .moment-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      cursor: zoom-in;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .moment-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .moment-img {
+      position: relative;
+      aspect-ratio: 4 / 4.3;
+      overflow: hidden;
+      background: var(--bg-warm);
+    }
+
+    .moment-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .moment-cap {
+      padding: 9px 10px;
+    }
+
+    .moment-cap strong {
+      display: block;
+      font-size: 13px;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .moment-cap span {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+      display: block;
+    }
+
+    .meal-panorama {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      margin-bottom: 14px;
+      cursor: zoom-in;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .meal-panorama:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .meal-panorama .pano-img {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--bg-warm);
+    }
+
+    .meal-panorama .pano-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .review-photos {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .review-photo-thumb {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      border-radius: 11px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      background: var(--bg-warm);
+    }
+
+    .review-photo-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .review-photo-thumb:hover img {
+      transform: scale(1.04);
+    }
+
     .gallery-item {
       border-radius: var(--radius-md);
       overflow: hidden;
@@ -1534,6 +1642,10 @@
         grid-template-columns: 1fr;
       }
 
+      .care-moments-grid {
+        grid-template-columns: 1fr;
+      }
+
       .verify-grid {
         grid-template-columns: 1fr;
       }
@@ -1685,9 +1797,44 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">✿ 用心藏在每一件小事里</div>
-          <h2 class="section-title">宝妈们最感动的温柔细节</h2>
+          <h2 class="section-title">温柔陪伴瞬间与宝妈感动细节</h2>
         </div>
-        <span class="section-meta">均来自真实雇主评价</span>
+        <span class="section-meta">均来自雇主真实晒图与评价</span>
+      </div>
+
+      <div class="care-moments-grid">
+        <figure class="moment-card" onclick="openLightbox('./assets/reviews/review-1.jpg', '浦东董女士好评晒图：阳光飘窗上温柔拉手陪宝宝互动玩耍')">
+          <div class="moment-img">
+            <img src="./assets/reviews/review-1.jpg" style="object-position: center 32%;" alt="阳光飘窗陪宝宝互动" loading="lazy" />
+            <span class="zoom-hint">放大</span>
+          </div>
+          <figcaption class="moment-cap">
+            <strong>阳光飘窗 · 拉手温柔互动</strong>
+            <span>浦东董女士晒图：每日抚触唱儿歌</span>
+          </figcaption>
+        </figure>
+
+        <figure class="moment-card" onclick="openLightbox('./assets/reviews/review-3.jpg', '浦东蒋女士好评晒图：怀抱宝宝耐心做追视追听早教互动')">
+          <div class="moment-img">
+            <img src="./assets/reviews/review-3.jpg" style="object-position: center 20%;" alt="怀抱宝宝追视追听训练" loading="lazy" />
+            <span class="zoom-hint">放大</span>
+          </div>
+          <figcaption class="moment-cap">
+            <strong>怀抱安抚 · 追视追听早教</strong>
+            <span>浦东蒋女士晒图：高需求宝戒抱睡</span>
+          </figcaption>
+        </figure>
+
+        <figure class="moment-card" onclick="openLightbox('./assets/reviews/review-6.jpg', '青浦刘女士好评晒图：手举红摇铃陪伴新生儿做视觉追踪')">
+          <div class="moment-img">
+            <img src="./assets/reviews/review-6.jpg" style="object-position: center 16%;" alt="新生儿视觉追踪早教" loading="lazy" />
+            <span class="zoom-hint">放大</span>
+          </div>
+          <figcaption class="moment-cap">
+            <strong>笑眼弯弯 · 视觉追踪训练</strong>
+            <span>青浦刘女士晒图：细心负责好沟通</span>
+          </figcaption>
+        </figure>
       </div>
 
       <div class="warmth-grid">
@@ -1832,6 +1979,17 @@
         <span class="meal-tag">1,421 次月子餐实操</span>
         <span class="meal-tag">三餐两点 / 三餐三点定制</span>
       </div>
+
+      <figure class="meal-panorama" onclick="openLightbox('./assets/reviews/review-2.jpg', '浦东董女士好评晒图：满桌三餐两点月子餐全景实拍（贝贝南瓜饭、蓝莓山药奶冻、清蒸黄鱼、厚蛋烧、虫草花鸡汤等）')">
+        <div class="pano-img">
+          <img src="./assets/reviews/review-2.jpg" alt="浦东董女士评价晒图：满桌月子餐全景" loading="lazy" />
+          <span class="zoom-hint">点击看全景大图</span>
+        </div>
+        <figcaption class="gallery-caption">
+          <strong>浦东董女士好评实拍 · 满桌月子餐全景大合集</strong>
+          <p>贝贝南瓜红枣饭、山药蓝莓拉花奶冻、清蒸黄鱼、玫瑰肉饼蒸蛋、厚蛋烧配蓝莓、虫草花鸡汤、红烧排骨、清炒虾仁……每天三餐两点好看又营养，助力亲喂涨奶。</p>
+        </figcaption>
+      </figure>
 
       <div class="gallery-grid">
         <figure class="gallery-item" onclick="openLightbox('./assets/meals-2.jpg', '一日三餐两点实拍：小米枸杞粥、贝贝南瓜红枣饭、红烧排骨、木瓜牛奶冻、白灼秋葵等')">
@@ -2139,7 +2297,11 @@
         role: '月嫂',
         outcome: '退黄疸 · 规律睡眠 · 通乳涨奶 · 满月赠小福兔',
         text: '赵阿姨的服务打消了新手爸妈的所有疑虑，认真负责，做事有条理，全家人都赞不绝口。对于宝宝，刚回家时宝宝黄疸较高并且黑白颠倒，在阿姨的悉心照料下宝宝多吃多排，恢复健康，睡眠也逐渐形成规律。每天陪着宝宝追视追听、抬头训练、洗澡抚触唱儿歌，科普带娃常识，满月还送了小福兔。对于宝妈，产后初期帮助按摩通乳，让宝宝喝到黄金初乳并改善涨奶不适，每天三餐两点好看又营养，亲喂奶量也在逐渐上涨。',
-        tags: ['高需求宝宝', '月子餐通乳', '细致护理']
+        tags: ['高需求宝宝', '月子餐通乳', '细致护理'],
+        photos: [
+          { src: './assets/reviews/review-1.jpg', cap: '董女士晒图：阳光飘窗温柔陪宝宝互动' },
+          { src: './assets/reviews/review-2.jpg', cap: '董女士晒图：满桌三餐两点月子餐合集' }
+        ]
       },
       {
         name: '蒋女士',
@@ -2148,7 +2310,12 @@
         role: '月嫂',
         outcome: '高需求宝宝戒抱睡 · 养成独立入睡 · 艾草调理',
         text: '赵阿姨带高需求宝宝非常有经验，我家宝宝第一个月在月子中心需要抱睡，不然就大哭，第二个月赵阿姨接手后将宝宝养成了能够独立睡觉的习惯，解放了我们双手，宝宝也变得比较乖。另外阿姨养身也有一套，帮我煮艾草水泡脚熏背，很舒服。',
-        tags: ['高需求宝宝', '月子餐通乳']
+        tags: ['高需求宝宝', '月子餐通乳'],
+        photos: [
+          { src: './assets/reviews/review-3.jpg', cap: '蒋女士晒图：怀抱宝宝做追视追听早教' },
+          { src: './assets/reviews/review-4.jpg', cap: '蒋女士晒图：精致花朵山药红枣点心' },
+          { src: './assets/reviews/review-5.jpg', cap: '蒋女士晒图：松软红枣芝麻发糕加餐' }
+        ]
       },
       {
         name: '刘女士',
@@ -2157,7 +2324,12 @@
         role: '月嫂',
         outcome: '细心有责任心 · 家人沟通顺畅',
         text: '阿姨照顾宝宝很细心，有责任心，对我照顾的也很好，跟家人沟通也很顺畅，很幸运遇到这么好的阿姨。',
-        tags: ['细致护理']
+        tags: ['细致护理'],
+        photos: [
+          { src: './assets/reviews/review-6.jpg', cap: '刘女士晒图：温柔陪伴新生儿视觉追踪训练' },
+          { src: './assets/reviews/review-7.jpg', cap: '刘女士晒图：菠菜鸡蛋卷配五谷杂粮粥早餐' },
+          { src: './assets/reviews/review-8.jpg', cap: '刘女士晒图：油焖大虾配虫草花鸡汤营养正餐' }
+        ]
       },
       {
         name: '曾女士',
@@ -2297,6 +2469,15 @@
           </div>
           <div class="review-outcome">✿ ${r.outcome}</div>
           <p class="review-text">${r.text}</p>
+          ${r.photos && r.photos.length ? `
+            <div class="review-photos">
+              ${r.photos.map(p => `
+                <div class="review-photo-thumb" onclick="openLightbox('${p.src}', '${p.cap}')">
+                  <img src="${p.src}" alt="${p.cap}" loading="lazy" />
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
         </article>
       `).join('');
     }
