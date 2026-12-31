@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>赵阿姨｜上海铂金月嫂 · 育婴师电子简历</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --bg: #FDF7F0;
+      --surface: #FFFDFB;
+      --surface-soft: #FCF6EE;
+      --ink: #3F2F27;
+      --ink-body: #5E4C42;
+      --ink-muted: #8E7B6F;
+      --accent: #CE8058;
+      --accent-deep: #B3653E;
+      --accent-soft: #FAEBE0;
+      --sage: #638272;
+      --sage-deep: #4A6858;
+      --sage-soft: #EAF2ED;
+      --gold: #BF914B;
+      --gold-soft: #FBF2DE;
+      --border: rgba(178, 130, 98, 0.18);
+      --font-sans: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+      --font-serif: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      background: #E9DFD4;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      background:
+        radial-gradient(120mm 85mm at 8% 0%, rgba(242, 185, 146, 0.22), transparent 72%),
+        radial-gradient(110mm 80mm at 95% 4%, rgba(248, 222, 188, 0.24), transparent 72%),
+        var(--bg);
+      padding: 12mm 13mm 11mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .page-body {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 13px;
+      box-shadow: 0 3px 10px rgba(145, 96, 65, 0.05);
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+    }
+
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sec-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 13px;
+      border-radius: 4px;
+      background: linear-gradient(180deg, #E29D76, #C67850);
+    }
+
+    .sec-sub {
+      font-size: 9.8px;
+      color: var(--ink-muted);
+    }
+
+    /* PAGE 1: HERO */
+    .hero-card {
+      padding: 13px 15px 12px;
+      background:
+        radial-gradient(85mm 50mm at 96% 6%, rgba(242, 185, 146, 0.2), transparent 72%),
+        linear-gradient(180deg, #FFFDFB 0%, #FDF7F0 100%);
+      border-radius: 16px;
+    }
+
+    .greeting-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      font-size: 9.8px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 9px;
+    }
+
+    .hero-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .avatar-box {
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .avatar-frame {
+      width: 82px;
+      height: 82px;
+      border-radius: 20px;
+      padding: 3px;
+      background: linear-gradient(145deg, #F3CBA3, #D58B63);
+    }
+
+    .avatar-frame img {
+      width: 100%;
+      height: 100%;
+      border-radius: 17px;
+      object-fit: cover;
+      object-position: center 14%;
+      display: block;
+    }
+
+    .status-pill {
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--sage);
+      color: #fff;
+      font-size: 8.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1.5px solid #fff;
+    }
+
+    .hero-info {
+      flex: 1;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .badge-gold {
+      background: linear-gradient(135deg, #FDF4E0, #F3DFB5);
+      color: #825B20;
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(191, 145, 75, 0.35);
+    }
+
+    .hero-tagline {
+      font-size: 11px;
+      color: var(--ink-body);
+      margin-bottom: 5px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .price-val {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--accent-deep);
+    }
+
+    .price-val small {
+      font-size: 9.8px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+    }
+
+    .id-pill {
+      font-size: 9.8px;
+      font-weight: 700;
+      color: var(--ink-body);
+      background: #FFFDFB;
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .stats-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .stat-box {
+      background: rgba(255, 253, 251, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 6px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .stat-num span {
+      font-size: 9.8px;
+      color: var(--accent);
+      font-weight: 700;
+      margin-left: 1px;
+    }
+
+    .stat-lbl {
+      font-size: 9.2px;
+      color: var(--ink-muted);
+      margin-top: 1px;
+    }
+
+    .chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 9px;
+    }
+
+    .chip {
+      font-size: 9.5px;
+      padding: 2.5px 8px;
+      border-radius: 999px;
+      background: #F8EFE5;
+      color: var(--ink-body);
+    }
+
+    .chip.sage {
+      background: var(--sage-soft);
+      color: var(--sage-deep);
+      font-weight: 600;
+    }
+
+    .quote-box {
+      margin-top: 9px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: #FFF7EE;
+      border-left: 3px solid var(--accent);
+      font-size: 10.3px;
+      color: var(--ink-body);
+      line-height: 1.58;
+    }
+
+    /* VERIFY BAR */
+    .verify-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+
+    .verify-pill {
+      background: var(--sage-soft);
+      border: 1px solid rgba(99, 130, 114, 0.22);
+      border-radius: 10px;
+      padding: 7px 8px;
+    }
+
+    .verify-pill strong {
+      display: block;
+      font-size: 10.3px;
+      color: var(--ink);
+      margin-bottom: 1px;
+    }
+
+    .verify-pill span {
+      font-size: 8.9px;
+      color: var(--sage-deep);
+    }
+
+    /* TWO-COLUMN DATA */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 9px;
+    }
+
+    .mini-scores {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+
+    .mini-s {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 4px;
+      text-align: center;
+    }
+
+    .mini-s b {
+      display: block;
+      font-size: 13.5px;
+      color: var(--accent-deep);
+      line-height: 1.1;
+    }
+
+    .mini-s.sage b {
+      color: var(--sage-deep);
+    }
+
+    .mini-s span {
+      font-size: 8.5px;
+      color: var(--ink-muted);
+    }
+
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5.5px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 56px 1fr 28px;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .bar-row span {
+      font-size: 9.6px;
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .bar-row b {
+      font-size: 9.6px;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .track {
+      height: 6.5px;
+      border-radius: 999px;
+      background: #F1E7DB;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #E5A780, #CE8058);
+    }
+
+    .fill.sage {
+      background: linear-gradient(90deg, #88AC9A, #638272);
+    }
+
+    .diary-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+
+    .diary-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 8px;
+    }
+
+    .diary-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .diary-item-top span {
+      font-size: 9.5px;
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .diary-item-top b {
+      font-size: 11.5px;
+      color: var(--ink);
+    }
+
+    .credit-summary {
+      margin-top: 7px;
+      font-size: 9px;
+      color: var(--ink-muted);
+      background: #FCF6EE;
+      padding: 5px 8px;
+      border-radius: 7px;
+      border: 1px dashed var(--border);
+      line-height: 1.48;
+    }
+
+    /* CERTS & TIMELINE */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 9px;
+    }
+
+    .cert-pill {
+      padding: 6px 8px;
+      border-radius: 9px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cert-pill.rare {
+      background: var(--gold-soft);
+      border-color: rgba(191, 145, 75, 0.35);
+    }
+
+    .cert-pill.quality {
+      background: var(--sage-soft);
+      border-color: rgba(99, 130, 114, 0.25);
+    }
+
+    .cert-pill strong {
+      font-size: 10px;
+      color: var(--ink);
+    }
+
+    .cert-pill em {
+      font-style: normal;
+      font-size: 8.2px;
+      font-weight: 700;
+      padding: 1.5px 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink-body);
+      white-space: nowrap;
+    }
+
+    .cert-pill.rare em { color: #875F21; }
+    .cert-pill.quality em { color: var(--sage-deep); }
+
+    .tl-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 12px;
+    }
+
+    .tl-row {
+      display: flex;
+      gap: 7px;
+      align-items: flex-start;
+    }
+
+    .tl-date {
+      font-size: 8.8px;
+      font-weight: 700;
+      color: var(--accent-deep);
+      background: var(--accent-soft);
+      padding: 1.5px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+      margin-top: 1px;
+    }
+
+    .tl-date.exam {
+      background: var(--sage-soft);
+      color: var(--sage-deep);
+    }
+
+    .tl-text strong {
+      font-size: 9.8px;
+      color: var(--ink);
+      display: block;
+    }
+
+    .tl-text span {
+      font-size: 8.8px;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      display: block;
+    }
+
+    /* PAGE 2: PHOTOS & MEALS */
+    .care-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+    }
+
+    .photo-card {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .photo-card .img-wrap {
+      width: 100%;
+      height: 58mm;
+      overflow: hidden;
+      background: #F4EAE0;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-card .cap {
+      padding: 6px 8px;
+    }
+
+    .photo-card .cap strong {
+      display: block;
+      font-size: 10px;
+      color: var(--ink);
+      margin-bottom: 1px;
+    }
+
+    .photo-card .cap span {
+      font-size: 8.8px;
+      color: var(--ink-muted);
+      line-height: 1.38;
+      display: block;
+    }
+
+    .warmth-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .warmth-mini {
+      padding: 7px 9px;
+      border-radius: 10px;
+      background: #FCF4EC;
+      border: 1px solid rgba(206, 128, 88, 0.2);
+    }
+
+    .warmth-mini.mint {
+      background: var(--sage-soft);
+      border-color: rgba(99, 130, 114, 0.22);
+    }
+
+    .warmth-mini.gold {
+      background: var(--gold-soft);
+      border-color: rgba(191, 145, 75, 0.25);
+    }
+
+    .warmth-mini strong {
+      display: block;
+      font-size: 10px;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .warmth-mini span {
+      font-size: 8.8px;
+      color: var(--ink-body);
+      line-height: 1.42;
+      display: block;
+    }
+
+    .meal-hero {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      position: relative;
+    }
+
+    .meal-hero img {
+      width: 100%;
+      height: 60mm;
+      object-fit: cover;
+      display: block;
+    }
+
+    .meal-hero-badge {
+      position: absolute;
+      left: 10px;
+      bottom: 8px;
+      background: rgba(63, 47, 39, 0.78);
+      color: #FFFDFB;
+      font-size: 9.5px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .meals-sub-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .meal-mini {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .meal-mini .m-img {
+      width: 100%;
+      height: 45mm;
+      overflow: hidden;
+    }
+
+    .meal-mini img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .meal-mini .m-cap {
+      padding: 5px 7px;
+    }
+
+    .meal-mini .m-cap strong {
+      display: block;
+      font-size: 9.4px;
+      color: var(--ink);
+    }
+
+    .meal-mini .m-cap span {
+      font-size: 8.4px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+      display: block;
+    }
+
+    .meal-note-bar {
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 11px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      font-size: 9.5px;
+      font-weight: 600;
+    }
+
+    /* PAGE 3: REVIEWS & SCHEDULE */
+    .praise-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 9px;
+    }
+
+    .p-tag {
+      font-size: 9px;
+      padding: 2.5px 8px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--ink-body);
+    }
+
+    .p-tag b {
+      color: var(--accent-deep);
+      margin-left: 2px;
+    }
+
+    .reviews-2col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .rev-box {
+      background: linear-gradient(180deg, #FFFDFB, #FCF6EE);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .rev-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rev-who {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .rev-who small {
+      font-weight: 500;
+      font-size: 8.8px;
+      color: var(--ink-muted);
+      margin-left: 4px;
+    }
+
+    .rev-role {
+      font-size: 8.3px;
+      font-weight: 700;
+      padding: 1.5px 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      white-space: nowrap;
+    }
+
+    .rev-role.yy {
+      background: var(--sage-soft);
+      color: var(--sage-deep);
+    }
+
+    .rev-win {
+      font-size: 8.8px;
+      font-weight: 700;
+      color: var(--sage-deep);
+      background: var(--sage-soft);
+      padding: 2px 7px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+
+    .rev-txt {
+      font-size: 9.6px;
+      color: var(--ink-body);
+      line-height: 1.56;
+    }
+
+    .sched-6 {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .m-card {
+      background: var(--sage-soft);
+      border: 1px solid rgba(99, 130, 114, 0.25);
+      border-radius: 9px;
+      padding: 6px 4px;
+      text-align: center;
+    }
+
+    .m-card strong {
+      display: block;
+      font-size: 10px;
+      color: var(--ink);
+    }
+
+    .m-card span {
+      display: inline-block;
+      margin-top: 2px;
+      font-size: 8.2px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--sage);
+      color: #fff;
+    }
+
+    .contact-strip {
+      display: grid;
+      grid-template-columns: 1.02fr 1.18fr;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #FDF1E5, #F9E7D7);
+      border: 1px solid rgba(206, 128, 88, 0.26);
+      align-items: center;
+    }
+
+    .contact-strip h4 {
+      font-family: var(--font-serif);
+      font-size: 12.5px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .contact-strip p {
+      font-size: 9.4px;
+      color: var(--ink-body);
+      line-height: 1.55;
+    }
+
+    .contact-right {
+      background: rgba(255, 253, 251, 0.9);
+      border-radius: 9px;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      font-size: 9.3px;
+      color: var(--ink-body);
+      line-height: 1.62;
+    }
+
+    .contact-right b {
+      color: var(--accent-deep);
+    }
+
+    /* PAGE FOOTER */
+    .page-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 6px;
+      margin-top: 4px;
+      border-top: 1px solid var(--border);
+      font-size: 8.8px;
+      color: var(--ink-muted);
+    }
+
+    .page-foot .blessing {
+      color: var(--accent-deep);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================= PAGE 1 ======================= -->
+  <section class="page">
+    <div class="page-body">
+      <!-- Hero -->
+      <div class="card hero-card">
+        <div class="greeting-pill">☀ 您好，准妈妈 · 愿用细心与温柔，陪您和宝宝度过安心月子时光</div>
+        <div class="hero-top">
+          <div class="avatar-box">
+            <div class="avatar-frame">
+              <img src="./assets/avatar.jpg" alt="赵阿姨形象照" />
+            </div>
+            <span class="status-pill">● 可接单 · 上海</span>
+          </div>
+          <div class="hero-info">
+            <div class="name-row">
+              <h1 class="hero-name">赵阿姨</h1>
+              <span class="badge-gold">✦ 铂金月嫂 · 育婴师</span>
+            </div>
+            <p class="hero-tagline">上海母婴专护 · 科学月子餐 · 高需求宝宝安抚与规律作息培养</p>
+            <div class="price-row">
+              <span class="price-val">¥18,800<small>/ 26天（支持3期免息）</small></span>
+              <span class="id-pill">天鹅到家简历编号：NO. 96356118</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-4">
+          <div class="stat-box">
+            <div class="stat-num">71<span>户</span></div>
+            <div class="stat-lbl">累计服务（含续约2户）</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">4.2<span>年</span></div>
+            <div class="stat-lbl">平台深耕（5年经验）</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">26<span>位</span></div>
+            <div class="stat-lbl">上海宝妈实名好评</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">9<span>项</span></div>
+            <div class="stat-lbl">专业母婴证书</div>
+          </div>
+        </div>
+
+        <div class="chips-row">
+          <span class="chip sage">常驻上海 · 配偶也在沪工作，安心稳定</span>
+          <span class="chip">51岁 · 属兔 · 狮子座</span>
+          <span class="chip">四川绵阳 · 普通话良好</span>
+          <span class="chip">已婚已育 · 高中学历</span>
+          <span class="chip">性格温和 · 说话轻柔 · 干活利索</span>
+        </div>
+
+        <div class="quote-box">
+          <strong>赵阿姨自述：</strong>“我来自四川，我喜欢母婴护理这个行业；性格温和有亲和力，照顾宝宝有爱心和耐心，做事勤劳，希望在我的帮助下可以陪伴宝宝健康快乐的成长。”
+        </div>
+      </div>
+
+      <!-- Safety Verification -->
+      <div class="verify-4">
+        <div class="verify-pill">
+          <strong>✓ 背景调查 · 通过</strong>
+          <span>2026.12.04 最新复核</span>
+        </div>
+        <div class="verify-pill">
+          <strong>✓ 权威体检 · 合格</strong>
+          <span>2026.03.05 合作体检机构</span>
+        </div>
+        <div class="verify-pill">
+          <strong>✓ 铂金技能 · 通过</strong>
+          <span>2025.12.12 考核认证</span>
+        </div>
+        <div class="verify-pill">
+          <strong>✓ 真实性承诺书</strong>
+          <span>实名+人脸核验｜丰富度90分</span>
+        </div>
+      </div>
+
+      <!-- Data Two Columns -->
+      <div class="two-col">
+        <div class="card">
+          <div class="sec-head">
+            <div class="sec-title">小鹅信用多维评分</div>
+            <span class="sec-sub">满分 10 分｜核验 2026-12-31</span>
+          </div>
+          <div class="mini-scores">
+            <div class="mini-s"><b>9.9</b><span>从业经验</span></div>
+            <div class="mini-s"><b>9.7</b><span>专业技能</span></div>
+            <div class="mini-s sage"><b>9.5</b><span>基础素质</span></div>
+            <div class="mini-s sage"><b>8.4</b><span>雇主评价</span></div>
+          </div>
+          <div class="bar-list">
+            <div class="bar-row"><span>婴儿护理</span><div class="track"><div class="fill" style="width:97%"></div></div><b>9.7</b></div>
+            <div class="bar-row"><span>乳房护理</span><div class="track"><div class="fill" style="width:94%"></div></div><b>9.4</b></div>
+            <div class="bar-row"><span>产妇护理</span><div class="track"><div class="fill" style="width:94%"></div></div><b>9.4</b></div>
+            <div class="bar-row"><span>月子餐制作</span><div class="track"><div class="fill" style="width:94%"></div></div><b>9.4</b></div>
+            <div class="bar-row"><span>服务意识</span><div class="track"><div class="fill sage" style="width:97%"></div></div><b>9.7</b></div>
+            <div class="bar-row"><span>沟通与卫生</span><div class="track"><div class="fill sage" style="width:95%"></div></div><b>9.5</b></div>
+            <div class="bar-row"><span>安全意识</span><div class="track"><div class="fill sage" style="width:95%"></div></div><b>9.5</b></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sec-head">
+            <div class="sec-title">萌芽日记 · 护理实录</div>
+            <span class="sec-sub">累计 4,294 次打卡</span>
+          </div>
+          <div class="diary-list">
+            <div class="diary-item">
+              <div class="diary-item-top"><span>月子餐制作</span><b>1,421 次</b></div>
+              <div class="track"><div class="fill" style="width:100%"></div></div>
+            </div>
+            <div class="diary-item">
+              <div class="diary-item-top"><span>护理观测</span><b>782 次</b></div>
+              <div class="track"><div class="fill" style="width:55%"></div></div>
+            </div>
+            <div class="diary-item">
+              <div class="diary-item-top"><span>换尿布记录</span><b>703 次</b></div>
+              <div class="track"><div class="fill sage" style="width:50%"></div></div>
+            </div>
+            <div class="diary-item">
+              <div class="diary-item-top"><span>早教开发</span><b>649 次</b></div>
+              <div class="track"><div class="fill sage" style="width:46%"></div></div>
+            </div>
+            <div class="diary-item">
+              <div class="diary-item-top"><span>体温监测</span><b>519 次</b></div>
+              <div class="track"><div class="fill" style="width:37%"></div></div>
+            </div>
+            <div class="diary-item">
+              <div class="diary-item-top"><span>脐部护理</span><b>210 次</b></div>
+              <div class="track"><div class="fill sage" style="width:18%"></div></div>
+            </div>
+          </div>
+          <div class="credit-summary">
+            <strong>小鹅信用官方评语：</strong>通过多重认证严格筛查，符合平台接单上户标准。持有多张家政技能相关证书，有非常丰富的新生宝宝、产妇照顾经验，获得大量雇主好评。
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificates & Timeline -->
+      <div class="card">
+        <div class="sec-head">
+          <div class="sec-title">9 项专业证书与 2022–2026 持续进修</div>
+          <span class="sec-sub">6 次专项培训 · 1 次等级考核</span>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-pill rare"><strong>营养师证</strong><em>稀缺证书</em></div>
+          <div class="cert-pill rare"><strong>产后康复证</strong><em>稀缺证书</em></div>
+          <div class="cert-pill quality"><strong>金牌辅食培训证书</strong><em>品质培训</em></div>
+          <div class="cert-pill quality"><strong>精品月嫂技能证书</strong><em>品质培训</em></div>
+          <div class="cert-pill quality"><strong>精品育婴师</strong><em>品质培训</em></div>
+          <div class="cert-pill"><strong>催乳师证</strong><em>岗位技能</em></div>
+          <div class="cert-pill"><strong>育婴师证</strong><em>专业资质</em></div>
+          <div class="cert-pill"><strong>育儿嫂岗位服务能力</strong><em>天鹅培训</em></div>
+          <div class="cert-pill"><strong>天鹅到家月嫂证书</strong><em>平台认证</em></div>
+        </div>
+
+        <div class="tl-grid">
+          <div class="tl-row">
+            <span class="tl-date">2026.03</span>
+            <div class="tl-text"><strong>婴幼儿安全急救</strong><span>专项急救培训，强化新生儿突发状况应急处置。</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-date exam">2025.12</span>
+            <div class="tl-text"><strong>月嫂技能等级考试 · 通过</strong><span>天鹅到家考核部官方认证，达铂金月嫂技能标准。</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-date">2024.03</span>
+            <div class="tl-text"><strong>精品月嫂（线下实操）</strong><span>新生儿健康护理、科学喂养与产后护理线下集中实操。</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-date">2023.04</span>
+            <div class="tl-text"><strong>精英早教（0–3岁）</strong><span>五大能力发展、早教互动游戏、九大敏感期与玩具挑选。</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-date">2023.02</span>
+            <div class="tl-text"><strong>金牌辅食训练营</strong><span>6–24月龄8类辅食制作及感冒、腹泻、便秘期食疗调理。</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-date">2022.10–11</span>
+            <div class="tl-text"><strong>精品育婴师 &amp; 岗位服务</strong><span>线下集中实操：1–6个月宝宝照护、科学喂养与哭闹安抚。</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span class="blessing">✿ 赵阿姨 · 上海铂金月嫂 / 育婴师电子简历</span>
+      <span>天鹅到家简历编号 NO. 96356118 ｜ 第 1 页 / 共 3 页</span>
+    </footer>
+  </section>
+
+  <!-- ======================= PAGE 2 ======================= -->
+  <section class="page">
+    <div class="page-body">
+      <!-- Baby Care Moments from Customer Reviews -->
+      <div class="card">
+        <div class="sec-head">
+          <div class="sec-title">温柔陪伴瞬间 · 来自上海雇主评论区实拍</div>
+          <span class="sec-sub">真诚喜爱宝宝 · 每日坚持互动早教</span>
+        </div>
+
+        <div class="care-strip">
+          <div class="photo-card">
+            <div class="img-wrap">
+              <img src="./assets/reviews/review-1.jpg" style="object-position: center 35%;" alt="阳光飘窗陪宝宝互动" />
+            </div>
+            <div class="cap">
+              <strong>阳光飘窗 · 拉手温柔互动</strong>
+              <span>浦东董女士好评晒图：每日洗澡抚触、唱儿歌、抬头训练，满月还贴心送小福兔。</span>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <div class="img-wrap">
+              <img src="./assets/reviews/review-3.jpg" style="object-position: center 22%;" alt="摇铃追视追听训练" />
+            </div>
+            <div class="cap">
+              <strong>怀抱安抚 · 追视追听早教</strong>
+              <span>浦东蒋女士好评晒图：擅长高需求宝宝，耐心把需抱睡宝宝培养出自主入睡习惯。</span>
+            </div>
+          </div>
+
+          <div class="photo-card">
+            <div class="img-wrap">
+              <img src="./assets/reviews/review-6.jpg" style="object-position: center 18%;" alt="新生儿视觉追踪早教" />
+            </div>
+            <div class="cap">
+              <strong>笑眼弯弯 · 视觉追踪训练</strong>
+              <span>青浦刘女士好评晒图：照顾宝宝细心有责任心，和全家沟通顺畅融洽。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="warmth-3">
+          <div class="warmth-mini">
+            <strong>🌙 夜间微动即醒 · 规律作息</strong>
+            <span>夜间手搭宝宝微动即醒；每日拍嗝排气操，助宝宝避开肠胀气与二月闹。</span>
+          </div>
+          <div class="warmth-mini gold">
+            <strong>🍲 按摩通乳 · 艾草产后调理</strong>
+            <span>产后初期协助按摩通乳、煮艾草水泡脚熏背洗头，帮助宝妈轻松下奶恢复。</span>
+          </div>
+          <div class="warmth-mini mint">
+            <strong>🐇 卫生细节 · 家人般仪式感</strong>
+            <span>做完饭顺手拖净厨房；下户前清洗好宝宝用品、给全家包好虾仁水饺。</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Postpartum Meals & Snacks Gallery -->
+      <div class="card">
+        <div class="sec-head">
+          <div class="sec-title">科学月子餐与精致点心 · 雇主与上户实拍</div>
+          <span class="sec-sub">持稀缺营养师证 · 1,421 次月子餐实操</span>
+        </div>
+
+        <div class="meal-hero">
+          <img src="./assets/reviews/review-2.jpg" alt="董女士评价晒图：满桌月子餐全景大合集" />
+          <span class="meal-hero-badge">浦东董女士好评实拍 · 三餐两点花样不重样（贝贝南瓜饭 / 清蒸黄鱼 / 蓝莓山药奶冻 / 厚蛋烧 / 虫草花鸡汤等）</span>
+        </div>
+
+        <div class="meals-sub-grid">
+          <div class="meal-mini">
+            <div class="m-img">
+              <img src="./assets/meals-2.jpg" alt="一日三餐两点分餐" />
+            </div>
+            <div class="m-cap">
+              <strong>一日三餐两点实拍</strong>
+              <span>小米枸杞粥、炖排骨、木瓜牛奶冻、白灼秋葵</span>
+            </div>
+          </div>
+
+          <div class="meal-mini">
+            <div class="m-img">
+              <img src="./assets/reviews/review-8.jpg" alt="刘女士晒图正餐" />
+            </div>
+            <div class="m-cap">
+              <strong>油焖大虾 · 鸡汤正餐</strong>
+              <span>青浦刘女士好评晒图：虫草花老母鸡汤+蒜蓉时蔬</span>
+            </div>
+          </div>
+
+          <div class="meal-mini">
+            <div class="m-img">
+              <img src="./assets/reviews/review-7.jpg" alt="刘女士晒图早餐" />
+            </div>
+            <div class="m-cap">
+              <strong>菠菜蛋卷 · 五谷粥</strong>
+              <span>青浦刘女士好评晒图：清淡营养元气月子早餐</span>
+            </div>
+          </div>
+
+          <div class="meal-mini">
+            <div class="m-img">
+              <img src="./assets/reviews/review-5.jpg" alt="蒋女士晒图点心" />
+            </div>
+            <div class="m-cap">
+              <strong>红枣芝麻发糕加餐</strong>
+              <span>浦东蒋女士好评晒图：手工自制松软月子点心</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="meal-note-bar">
+          <span>✿ 科学分阶段调理：第一周排恶露清淡开胃 · 第二周温补修复 · 第三四周营养下奶不长胖</span>
+          <span>支持三餐两点 / 三餐三点按宝妈口味定制</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span class="blessing">✿ 所有照护与月子餐照片均来自天鹅到家简历与雇主真实晒图</span>
+      <span>天鹅到家简历编号 NO. 96356118 ｜ 第 2 页 / 共 3 页</span>
+    </footer>
+  </section>
+
+  <!-- ======================= PAGE 3 ======================= -->
+  <section class="page">
+    <div class="page-body">
+      <!-- Employer Reviews -->
+      <div class="card">
+        <div class="sec-head">
+          <div class="sec-title">上海家庭实名好评墙（精选 8 户真实案例）</div>
+          <span class="sec-sub">天鹅到家平台累计 26 条实名客户好评</span>
+        </div>
+
+        <div class="praise-row">
+          <span class="p-tag">相处愉快<b>14</b></span>
+          <span class="p-tag">责任心强<b>12</b></span>
+          <span class="p-tag">有亲和力<b>11</b></span>
+          <span class="p-tag">形象气质好<b>11</b></span>
+          <span class="p-tag">干净整洁<b>10</b></span>
+          <span class="p-tag">沟通顺畅<b>9</b></span>
+          <span class="p-tag">做事仔细认真<b>8</b></span>
+          <span class="p-tag">月子餐好吃<b>8</b></span>
+          <span class="p-tag">做饭好吃<b>7</b></span>
+          <span class="p-tag">专业知识丰富<b>7</b></span>
+          <span class="p-tag">和家人相处愉快<b>6</b></span>
+          <span class="p-tag">对产妇耐心<b>4</b></span>
+          <span class="p-tag">说话轻柔<b>1</b></span>
+        </div>
+
+        <div class="reviews-2col">
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">董女士<small>上海浦东新区 · 2026.08–09</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">退黄疸 · 规律睡眠 · 通乳涨奶 · 满月赠小福兔</span>
+            <p class="rev-txt">赵阿姨打消了新手爸妈的所有疑虑，认真负责有条理。宝宝刚回家黄疸高、黑白颠倒，经照料多吃多排恢复健康并形成规律睡眠；每天追视追听、抬头训练、洗澡抚触唱儿歌。产后初期帮我按摩通乳改善涨奶，三餐两点好看又营养，亲喂奶量稳步上涨，满月还贴心送了小福兔。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">刘女士<small>上海闵行区 · 2025.05–06（剖腹产）</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">首月增重近4斤·长高7cm · 避开二月闹</span>
+            <p class="rev-txt">剖腹产无老人帮衬，夜间手搭宝宝身上微动即醒；每日洗澡、抚触、唱儿歌、看黑白卡、排气操、每顿拍嗝，顺利避开二月闹与肠胀气，脐带无出血、黄疸退得快，满月增重近四斤、长高7cm；下户前洗净所有宝宝用品还给全家包了虾仁水饺。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">蒋女士<small>上海浦东新区 · 2026.04–05</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">高需求宝宝戒抱睡 · 自主入睡 · 艾草调理</span>
+            <p class="rev-txt">带高需求宝宝非常有经验！我家宝宝第一个月在月子中心需要抱睡不然大哭，第二个月赵阿姨接手后养成了独立睡觉习惯，解放双手。阿姨养生也有一套，帮我煮艾草水泡脚熏背很舒服。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">刘女士<small>上海青浦区 · 2026.01–02</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">细心负责 · 沟通顺畅 · 晒图力荐</span>
+            <p class="rev-txt">阿姨照顾宝宝很细心，有责任心，对我照顾的也很好，跟家人沟通也很顺畅，很幸运遇到这么好的阿姨。（并附摇铃早教、营养早餐与正餐实拍晒图）</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">曾女士<small>上海青浦区 · 2025.10–12（42天）</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">红屁屁细致护理 · 42天全程不松懈</span>
+            <p class="rev-txt">42天服务期间针对宝宝红屁屁细致护理、持续观察恢复进展，直到下户最后一天都保持高标准不松懈，全家人相处十分融洽。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">李女士<small>上海嘉定区 · 2025.09</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">二月宝规律作息 · 卫生细节满分</span>
+            <p class="rev-txt">帮二月宝养成“上午一小觉、下午一大觉”的规律作息；饭菜合口味；每次做完饭都会顺手把厨房地拖干净，卫生习惯非常到位。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">朱女士<small>上海浦东新区 · 2024.12–2025.01</small></div>
+              <span class="rev-role">月嫂</span>
+            </div>
+            <span class="rev-win">“阿姨界的天花板” · 点心花样多</span>
+            <p class="rev-txt">评价为“阿姨界的天花板”：思路清楚、干活麻利、做饭特别好吃、加餐点心花样多，做事负责踏实，新手家庭非常安心。</p>
+          </div>
+
+          <div class="rev-box">
+            <div class="rev-top">
+              <div class="rev-who">罗女士 &amp; 卢女士<small>松江区 / 嘉定区 · 2025</small></div>
+              <span class="rev-role yy">育婴师 / 月嫂</span>
+            </div>
+            <span class="rev-win">高需求宝宝有耐心 · 连大宝都舍不得下户</span>
+            <p class="rev-txt">高需求宝宝照护极有耐心、做事有条理、普通话标准；发自内心喜欢宝宝，与家人相处和谐，连家里大宝都舍不得阿姨离开。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2027 Schedule & Booking Info -->
+      <div class="card">
+        <div class="sec-head">
+          <div class="sec-title">2027 年档期参考与面试预约</div>
+          <span class="sec-sub">上海全区可上户 · 支持 26天 / 42天 / 52天</span>
+        </div>
+
+        <div class="sched-6">
+          <div class="m-card"><strong>2027年1月</strong><span>当前可约</span></div>
+          <div class="m-card"><strong>2027年2月</strong><span>欢迎咨询</span></div>
+          <div class="m-card"><strong>2027年3月</strong><span>欢迎咨询</span></div>
+          <div class="m-card"><strong>2027年4月</strong><span>欢迎咨询</span></div>
+          <div class="m-card"><strong>2027年5月</strong><span>欢迎咨询</span></div>
+          <div class="m-card"><strong>2027年6月</strong><span>欢迎咨询</span></div>
+        </div>
+
+        <div class="contact-strip">
+          <div>
+            <h4>如何预约赵阿姨视频面试？</h4>
+            <p>
+              ① 您可直接在天鹅到家报出简历编号 <strong>NO. 96356118</strong> 预约；<br />
+              ② 也欢迎微信或电话联系确认预产期、所在区域与期望服务天数，提前安排视频面试沟通宝宝照护与月子餐口味偏好。
+            </p>
+          </div>
+          <div class="contact-right">
+            <div>天鹅到家编号：<b>NO. 96356118</b></div>
+            <div>在线互动主页：<a href="https://renrenjin2002.github.io/zhao-ayi-homepage/" style="color:#B3653E;font-weight:700;text-decoration:none;">renrenjin2002.github.io/zhao-ayi-homepage</a></div>
+            <div>微信 / 电话：<b>（可联系顾问或转发人获取）</b></div>
+            <div>沟通时段：每日 09:00 – 21:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span class="blessing">愿每一位新妈妈都被温柔照料，愿每一个新生命都健康快乐成长 🌿</span>
+      <span>档案核验日期：2026-12-31 ｜ 第 3 页 / 共 3 页</span>
+    </footer>
+  </section>
+
+</body>
+</html>
